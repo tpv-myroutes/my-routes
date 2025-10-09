@@ -1,3 +1,9 @@
 theme: jekyll-theme-slate
 title: TrainingPeaks Virtual - My Routes
 description: Bookmark this to keep an eye on my project updates!
+
+nav:
+  - title: "Home"
+    url: /
+  - title: "How To"
+    url: /howto
